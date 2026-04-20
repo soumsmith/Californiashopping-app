@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Aperçu produit">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f5f4"/>
+      <stop offset="100%" stop-color="#e7e5e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <rect x="280" y="380" width="240" height="180" rx="16" fill="#d6d3d1" stroke="#a8a29e" stroke-width="4"/>
+  <circle cx="400" cy="470" r="48" fill="#78716c" opacity="0.35"/>
+  <path fill="#78716c" opacity="0.45" d="M340 560h120l-20 80H360l-20-80z"/>
+  <text x="400" y="720" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" fill="#78716c">Californiashopping</text>
+</svg>
